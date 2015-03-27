@@ -70,3 +70,39 @@ Some notes on the command reference.
  Generates a random number between [a, b] if a range is provided or a random integer if a range is not provided.
 ### rand.randfloat(a, b)
  Generates a random floating-point number between [a, b].
+
+## SDL
+### SDL.MakeWindow(width, height, title, [fullscreen])
+ Creates an SDL window of size width by height with the matching title. If fullscreen is specified, it will be created as a fullscreen window.
+### SDL.flip()
+ Flips the current framebuffer.
+### SDL.event()
+ Handles the SDL event queue.
+### SDL.clearScreen()
+ Clears the current screen.
+### SDL.running()
+ Returns true if the window has not been closed or escape has not been pressed.
+### SDL.waitkey()
+ Halts the program and waits for a keypress.
+### SDL.quit()
+ Quits the application.
+
+## OpenGL
+### SDL.glLoadIdentity()
+ Loads the identity matrix.
+### SDL.glTranslatef(x, y, z)
+ Translates the current matrix by [x, y, z].
+### SDL.glRotatef(deg, x, y, z)
+ Rotates the current matrix by an angle specified by degree along the [x, y, z] axis.
+### SDL.glScalef(x, y, z)
+ Scales the current matrix by each dimension x, y, z.
+### SDL.glBegin(primitive)
+ Begins displaying a mesh of type primitive. The only valid primitive type is SDL.GL_TRIANGLES.
+### SDL.glColor3f(r, g, b)
+ Specifies the rgb color of a triangle vertex.
+### SDL.glVertex3f(x, y, z)
+ Specifies the xyz coordinate of a triangle vertex.
+### SDL.glNormal3f(x, y, z)
+ Specifies the xyz normal of a triangle vertex.
+### SDL.glEnd()
+ Ends a mesh display list.
