@@ -18,7 +18,7 @@ Some notes on the command reference.
  Returns the current time in seconds.
 
 ## Duck
-### duck.eval(source)
+### eval(source)
  Evaluates a duck program as source code.
 ### duck.parses(source)
  Reports whether a snippet of code is valid duck source code.
@@ -62,3 +62,11 @@ Some notes on the command reference.
  Returns the value of a number rounded down to the nearest whole value.
 ### math.abs(num)
  Returns the absolute value of a number.
+
+## Random
+### rand.seed([value])
+ Initializes the random number generator with the seed value provided or the current system time.
+### rand.randint(a, b)
+ Generates a random number between [a, b] if a range is provided or a random integer if a range is not provided.
+### rand.randfloat(a, b)
+ Generates a random floating-point number between [a, b].
