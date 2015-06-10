@@ -1,0 +1,1 @@
+![Duck logo](http://ducklang.org/1081737.png)
