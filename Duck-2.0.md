@@ -225,7 +225,9 @@ The keywords are:
 * complement
 * shift
 
-### Multithreading
+### Multithreading and thread-safe types
+
+### Databases
 
 Existing:
 ### Math
