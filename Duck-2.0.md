@@ -140,7 +140,32 @@ Edits: Add local and global keywords. Modify use of `static`. Add `require(s)` k
 - replaced dictionary syntax with array syntax
 - support for operator overloading
 
+**Operator Overloading**
+Functions with string identifiers can be used for operator overloading.
+
+
+The keywords are:
+* `"++"`
+* `"--"`
+* `"+"`
+* `"-"`
+* `"*"`
+* `"/"`
+* `"!"`
+* `"mod"`
+* `"."`
+* `"()"`
+* `"[]"`
+* `"bool"`
+* `"toString"`
+* `"serialize"`
+* `"unserialize"`
+* `"len"`
+
 ## Standard Library
+
+### Exception
+* exception type
 
 ### FILE
 * handle = file.open(_file_, mode)
@@ -192,6 +217,13 @@ Edits: Add local and global keywords. Modify use of `static`. Add `require(s)` k
 * SHA
 * AES
 * MD5
+
+### bitwise
+* and
+* or
+* xor
+* complement
+* shift
 
 Existing:
 ### Math
