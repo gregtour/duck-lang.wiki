@@ -125,7 +125,6 @@ Edits: Add local and global keywords. Modify use of `static`.
 * handle = file.open(_file_, mode)
 * handle = file.openw(_file_)
 * handle = file.openr(_file_)
-*
 * handle.read()
 * handle.write()
 * handle.read_binary()
@@ -139,6 +138,39 @@ Edits: Add local and global keywords. Modify use of `static`.
 * len(string)
 * string[a] accessing
 * string.substr(a, b, c)
+
+### Network
+* connect
+* server
+* etc.
+* TCP, UDP, HTTP, FTP, HTTPS
+* SSL, TSL
+
+### GUI
+* Make window
+* Forms
+* etc.
+
+### HTML / WebPage
+* Make page, display page, manipulate page
+* For JavaScript built-in runtime
+* Make server pages and forms
+* Crossover with graphical user interface
+
+### Extra Math
+* BigNum, BigInteger
+* Matrix
+* Vector
+* Quaternion
+
+### Time
+
+### Crypto
+* DES
+* RSA
+* SHA
+* AES
+* MD5
 
 Existing:
 ### Math
