@@ -118,6 +118,27 @@
 Edits: Add local and global keywords. Modify use of `static`. Add `require(s)` keyword.
 
 ### Description of Changes
+**Language Changes**
+- include function for module building
+- import multiple libraries
+- self-assignment operators: ++, --, +=, -=, *=, /=
+- syntax: changed function->func, new endif keyword
+- added for-each loops
+- added step parameters in for loops
+- added do/while loops
+- added let expressions for local variable scope
+- added exceptions
+- added try / catch / done for exception handling
+- added throw keyword
+- void return is now allowed
+- functions can have string identifiers (explained later)
+- added classes as a native feature
+- removed bitwise operators
+- added `mod` as a builtin operator
+- added `is` and `is not` conditionals for checking class type
+- added `new` and `this` keywords
+- replaced dictionary syntax with array syntax
+- support for operator overloading
 
 ## Standard Library
 
