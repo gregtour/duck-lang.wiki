@@ -225,6 +225,8 @@ The keywords are:
 * complement
 * shift
 
+### Multithreading
+
 Existing:
 ### Math
 ### Random
