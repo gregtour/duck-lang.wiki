@@ -115,7 +115,7 @@
           ::= false
 ```
 
-Edits: Add local and global keywords. Modify use of `static`.
+Edits: Add local and global keywords. Modify use of `static`. Add `require(s)` keyword.
 
 ### Description of Changes
 
@@ -179,3 +179,13 @@ Existing:
 * Improvements
 
 ### stdduck
+
+## Library Examples
+* Operator overloading
+* User defined types / Custom types
+* Creating instanced objects
+* Memory management core
+* Special C macros for library writing
+* Bindings
+* Build system for import and require
+* Potentially using dynamic linking, or build options
